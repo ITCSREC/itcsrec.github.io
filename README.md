@@ -13,6 +13,34 @@ In an era of global collaboration, joint curricula, student mobility, and cross-
 
 ---
 
+## Keynote Speaker
+
+<img src="StevePhoto.jpg" alt="Professor Stephen MacDonell" width="220" style="border-radius: 8px; margin-bottom: 15px;">
+
+### Professor Stephen MacDonell
+**Te Herenga Waka—Victoria University of Wellington, New Zealand**
+
+### Looking to the Horizon: Research and Innovation Spanning Europe and Australasia
+
+**Abstract**
+
+The international context for science, research and innovation is in flux. In the face of substantial uncertainty and instability, Europe is adopting an increasingly bullish stance regarding its place in the international science sphere. Building on decades of Euro-centric collectivism, the continent has ambitions to be the home of the world's single largest funding source for impact-oriented research and innovation.
+
+As a means of achieving these ambitions, it is adding more and more international partners to its Horizon Europe family. New Zealand has been able to access Horizon Europe funding since 2024; Australia is joining in 2027. The next seven-year iteration of Horizon funding will begin in 2028.
+
+What is the form and nature of our access to Horizon funding? What could this opportunity look like for computer science researchers in Australasia? What has New Zealand learned to date that might inform what both countries do next to maximise our chances of success?
+
+**Speaker Biography**
+
+Stephen MacDonell is a Professor in Engineering and Computer Science and Co-Director of Te Whiri Kawe—Centre for Data Science and Artificial Intelligence (CDSAI) at Te Herenga Waka—Victoria University of Wellington, New Zealand. He holds degrees from the University of Otago and a PhD from the University of Cambridge. Stephen has been recently named a Fellow of Engineering New Zealand Te Ao Rangahau.
+
+His research spans software engineering, data science and digital technologies, with publications in leading international journals and more than 120 peer-reviewed conference papers.
+
+Stephen is a Fellow of IT Professionals NZ, a Senior Member of IEEE and the IEEE Computer Society, and a Member of ACM. He previously served as Deputy Director and Theme Leader for Data Science & Digital Technologies in New Zealand's National Science Challenge, Science for Technological Innovation (2016–2024).
+
+He is currently New Zealand's Horizon Europe Pillar II National Contact Point for Cluster 3 (Civil Security for Society) and Cluster 4 (Digital and Industry).
+---
+
 ## Conference Scope
 
 **Topics of interest include (but are not limited to):**
