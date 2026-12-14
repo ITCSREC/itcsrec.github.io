@@ -2,6 +2,7 @@
 ### International and Transnational Computer Science Research and Education Conference  
 **Part of [Australasian Computer Science Week (ACSW 2027)](https://acsw.core.edu.au/)**  
 **1–5 February 2027 – Australian National University, (Canberra, Australia)**  
+**Conference Day - Wednesday, 3 February, 2027**  
 
 ---
 
