@@ -15,7 +15,7 @@ In an era of global collaboration, joint curricula, student mobility, and cross-
 
 ---
 
-## Keynote Speaker
+## Keynote
 
 <img src="StevePhoto.jpg" alt="Professor Stephen MacDonell" width="220" style="border-radius: 8px; margin-bottom: 15px;">
 
