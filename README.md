@@ -18,7 +18,7 @@ In an era of global collaboration, joint curricula, student mobility, and cross-
 <img src="StevePhoto.jpg" alt="Professor Stephen MacDonell" width="220" style="border-radius: 8px; margin-bottom: 15px;">
 
 ### Professor Stephen MacDonell
-**Te Herenga Waka—Victoria University of Wellington, New Zealand**
+**Te Herenga Waka - Victoria University of Wellington, New Zealand**
 
 ### Looking to the Horizon: Research and Innovation Spanning Europe and Australasia
 
@@ -32,11 +32,11 @@ What is the form and nature of our access to Horizon funding? What could this op
 
 **Speaker Biography**
 
-Stephen MacDonell is a Professor in Engineering and Computer Science and Co-Director of Te Whiri Kawe—Centre for Data Science and Artificial Intelligence (CDSAI) at Te Herenga Waka—Victoria University of Wellington, New Zealand. He holds degrees from the University of Otago and a PhD from the University of Cambridge. Stephen has been recently named a Fellow of Engineering New Zealand Te Ao Rangahau.
+Stephen MacDonell is a Professor in Engineering and Computer Science and Co-Director of Te Whiri Kawe - Centre for Data Science and Artificial Intelligence (CDSAI) at Te Herenga Waka - Victoria University of Wellington, New Zealand. He holds degrees from the University of Otago and a PhD from the University of Cambridge. 
 
 His research spans software engineering, data science and digital technologies, with publications in leading international journals and more than 120 peer-reviewed conference papers.
 
-Stephen is a Fellow of IT Professionals NZ, a Senior Member of IEEE and the IEEE Computer Society, and a Member of ACM. He previously served as Deputy Director and Theme Leader for Data Science & Digital Technologies in New Zealand's National Science Challenge, Science for Technological Innovation (2016–2024).
+Stephen is a Fellow of IT Professionals NZ, a Senior Member of IEEE and the IEEE Computer Society, and a Member of ACM. Stephen has been recently named a Fellow of Engineering New Zealand Te Ao Rangahau. He previously served as Deputy Director and Theme Leader for Data Science & Digital Technologies in New Zealand's National Science Challenge, Science for Technological Innovation (2016–2024).
 
 He is currently New Zealand's Horizon Europe Pillar II National Contact Point for Cluster 3 (Civil Security for Society) and Cluster 4 (Digital and Industry).
 ---
